@@ -1,0 +1,2 @@
+agentscope[model-gemini]
+python-dotenv
